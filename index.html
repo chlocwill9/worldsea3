@@ -246,7 +246,7 @@
             <!-- Action Buttons & Language Toggle -->
             <div class="flex items-center gap-2 sm:gap-3.5 shrink-0">
                 <div class="flex items-center gap-1.5 font-mono text-[11px] tracking-[0.12em] uppercase border border-hairline rounded-full px-2.5 py-1.5" role="group" aria-label="Language switch">
-                    <button id="lang-cn" type="button" onclick="setLanguage('cn')" class="transition-colors hover:text-obsidian cursor-pointer px-1">CN</button>
+                  <button id="lang-cn" type="button" onclick="setLanguage('cn')" ...
                     <span class="text-hairline select-none">/</span>
                     <button id="lang-en" type="button" onclick="setLanguage('en')" class="transition-colors hover:text-obsidian cursor-pointer px-1">EN</button>
                 </div>
@@ -1175,7 +1175,7 @@
 
         // 7. Initialize Events on Window Load
         window.addEventListener('load', () => {
-            setLanguage(currentLang);
+            setLanguage('en');
             runPreloader();
 
             // Replay Intro Buttons
